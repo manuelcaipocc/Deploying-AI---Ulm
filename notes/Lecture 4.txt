@@ -1,0 +1,128 @@
+model fairnes/ bias
+
+relevance for data drift, mitigating bias, discovering bias
+ bias i sthe fairness, technical mathematical machine learninf field,
+
+Definition of fairness:
+addressing bias matrices at the same time could be a task for later while working
+
+confusino matrix.
+
+Important because is the foundation methodology to introducoin classification problems.
+
+in reality we can never achieve a clear cut, this overlap in the middle between black and white, we always have a treshhold.
+
+evaluation of mitigations methodologies, model metrics.
+
+For instance accuracy is the portion accurately predicted.
+
+in real cases de positive prediceted value has agood performance, but the other metrics like F1 score, armonic mean. F1 score.
+
+Review F1 score intuition!!
+
+Fairness and bias:
+
+basic use for 2 dimensions:
+
+in real applicaitons we will have more classes than one.
+
+conceptually it is not a big difference having more variables
+
+To be Fair mean has a more  economic meaning, thematical machine learning used
+Bias in inclined
+
+A = gender for example lecture , A=0 women, 
+corresponding random variables  are Xp, negative variable  Xq positiv
+
+Tau is a threshold limit of decision.
+
+ ROC evaluation, review.
+
+Key metrics review important,
+Base rate, should get along, look for clear explanation
+certain metrics are possible and not possible
+we will no fairness if the base rate is not right
+
+positive prediction rate, everything to be no the negative area, proportion of all the positive things
+we have predicted, review as well!!
+become familiar with them, important topic.
+
+
+demographic parity, fairness metric used by organization people, means the positive prediction rate need to be identical across the 
+everything right from the threshold is equal to
+if we have a no balanced data, we have to have for instance 0.3 , we accept the same proportion
+
+is the most unfair fairness metrics, dictate that the decision will be taken on proportion of population
+example, the uni tried to include demographic parity based on the acceptance in the uni.
+If we have 1000 application, if we accept 10 percent, y we have 10 black applicant only 1 can get accepted, demographic parity depending on the base space
+is unfair method, we bias to less qualified applicants.
+
+achieving fairness we need to fully understand what we are requesting, and second we need to understand the data, bias is just inherent ccharacteristic from the data
+
+positive prediction rate, regardless if I take X form the positive or negative have to be one, the probability of my random variable across positive negative, goes one.
+Review this definition to understand!!
+
+Prediction need to be one.
+in research articles we find this expressions more complicated.
+
+my probability of being accepted as a men is equal to be accepted as a woman.
+Fairness measures in every company, but it depends in the populations.
+
+Probability of being promoted is the same as like a woman.
+
+Equality of opportunity
+
+means the true positive rate should be the same, taking away ethnic.
+
+probability of my predictions X.
+
+True positive, we can add another condition. given that my label is one1.
+Predicted random variable is independent from the protective attribute,
+
+under the condition my predictions is independent from the gender.
+
+Equality of odds, requires that true positive outcome is identical, and false positive outcome is also identical for each class. Identical across the feature requirements
+we manipulate data to achieve this requirement.
+
+positive predictive value parity:
+probability of being truly predicted is equal between the features analyzed.
+
+Accuracy Parity
+
+accuracy across the genders is the same, is right, this should be high, high ratio of both gender. Data has to have good shape.
+
+
+review meaning equality of opportunity. describe each one to understand stadisdics symbols.
+
+Look at the metrics, absolute difference, real differences, 
+
+
+look at the differences, measurements, the same but calculation of the substraction.
+
+we use gaussian distribution as an example.
+
+
+TPR should be indentical, correspondes to the roc curve, we have demoographics curves depending on the threshold, depedning of the tau value, the demographic parity, they are diferent based on the shift of tau, key in practical applications, dependign on the data strutures, probability distribution, we will not achive fairness metrics.
+
+with an specific tau value we can do this, we needed to have 2 thresholds, otherwise we are not able to achieve this.
+
+Equality of opportunity with on threshold, depending on where I am. we may not go deeper, theoretically, we could achieve it. Identical true positive rates, we need a tau value where the two points of the rock curve are identical. we fully achieve the quality of opportunity.
+
+Equality of odds, TPR , FDR equal, intersection of the roc curves, but why, look for deep explanations !!! how to get intuition!
+
+
+Ideally, there is a space of optimization, the minimum of both curves, we need to agree on going further with this space, modifying the models with roc curves that go below!! , again why!
+
+positive predicted value parity, presicion curve, predicted as a function of the tau value, I have to understand how a confusion matrix gets to be a distribution!!! explain!
+
+the intersection  is important for PPVP, here is again the pa curve.
+
+If we look at the values, accuracy presicion, in the example we have, the TPR for woman, 0.485, unacceptable, but what does it mean, what should i accept. fine tune in this model, fairness metrics, interesting here, to analyze, 
+
+Accuracy is improtantn as well, one treshhold, I need to analize the threshold and understand why is a distribution!! how this tau appeared !
+
+Excercises are there, 2 weeks!
+
+next week we will dive scenarios, mitigate bias in nexts sesiones
+
+

@@ -1,0 +1,16 @@
+KS value 0.073
+
+D alpha 0,3 is 0.0721
+D alpha 0.2 is 0.0794
+D alpha 0.1 is 0.
+
+p=1-alpha 
+
+0.3 para alpha 0.3
+
+si temenos un accumulativ function z temenos 0.7 , temenos 30% , treshhold in the right side, we could find another 30%, 30% of the value could still be on the right side
+thez said there is no drift.
+
+si temenos 10%, alpha 0.1 ,significance level 0.1 un K value higher tahn corresponding k value, we are farther in teh right , area of empiral data, identified, rare curves, drift
+
+onlz if we accept de 0.3 level, no one will use, 30 stadisticlz is irrelevant, only with significance of 0.3 es data drift.

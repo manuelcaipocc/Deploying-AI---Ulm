@@ -1,0 +1,126 @@
+Entropy : Messurement of uncertainty
+cross entropy= 
+
+Relation cross entropy 
+
+there is something missing the entropy of the random variable x, natural relation of a variable x and kullbark P||Q en the entropy, the last one is never negative.
+
+Whatever we do, about a model P real Q, predition, we will never reduce the zncertainty, kurback diverge.
+
+Gauss distribution, and binomial distribution are used in the lecture, and waibull as well.
+
+Example. we try to preduct Q, the entropy o f X, uncertaintity of my random variable remains the same, Entropy dependence on the variance, if I reduce it, it reduces, but in the same process no chaing the variance it keeps constante, 
+
+If we move q, the cross entropy increases, kullbark largance divergs, increases as well
+
+whatever I do qith another model, it doednt overcome the uncertainty of randomvariable.
+
+we usually said that the kullbak is no t simetriy, circunstances where the cross entropy is identical, if there is no variation in the uncertainty of the variable
+
+it has the same variance, is possible to hace identical cross entropy and kullbark hardball 
+
+actual mesure is the area under the curce, H p|q is not H q|p, is not identical, could be the p is more predictable tahn q, and therefore they are not necesarrily identical.
+
+si la varianza es pequenia entonces la entropia es menor, queda claro.
+
+
+Jensen Shannon distance d js (P||Q) is the normalized o fthe kullback leibler(KL) divergence.
+
+dsj(P|Q)=root(Dkl(H|M)+Dkl(Q|M), M = avg(P,Q)
+
+a probability distribution example of a coin
+
+normally 0.5 , but it was manipulated and it was 0.4.
+the green one, is the avg, of the right and lef,t ( netrual in the middle)
+binomial is not gauss, but it can get approximated to gauss.
+
+the cumulative distribution , review later.
+
+HEre calculation Jensen Shannon distance. in the exercises to do it later with python
+
+adititonaly we have Weibull distribution , large automotive company, its a use topic the cuality of parts, ideally, should hold for a certain number of years, 
+we build a product with the goal that it works but completely, not part by part.
+Weibull capture lifespan of parts.
+
+
+WEbull can be represented in differente shapes, lamba shows life expectations, to remain intact.
+
+
+The larger lamda is in a webull distribution the more changes the curve.
+
+but the curve in development is different than the real data.
+if the curves are identical, Kq= 1.5, but could be that k is getting smoller, sooner than I expected .
+
+Jensen Shannon distnance,describes those proceses.
+
+Natural failure rates, we will have natural proceses, if the job is well done, we have less failures in the beginning, and the should be pushed ot the futures.
+#jensen Shannon distance, remain until a certain level in reality, in real life, we wont develop  a curve, are diverging from the research and test.
+
+lambda is the life expectancy.
+
+4 comparison o fthe Weibull, red one development test, we expect red one, first variation, larger  failure rate but shorter life span.
+smalled failurerante shorter life span
+smaller failure rate, larger lifeslpan
+larger gailure rate larger lifespan.
+
+working in data scientist, probability distribution.
+
+OVerlap coefficient for probability distribution = is easier, interseccion, minimun of P and Q, area under the curve intersecicon of areas 
+U=0 variance 1,
+
+P and Q are the same the metric is cero, all these metrics they end up with a certain limit, Shannon, exam!! resalt this calculate the limit.
+
+For instance the limit here is one, if they are completely separated, they do no have anythingto do with each other you have 2 curves, it would be one plus one.
+Overlap coefficient. Read more about overlap coefficient, important matematicly description, how to calculate importante to understand and approve.
+
+If we change the variance the minimun, where the overlap voefficiente is maximxed,  importante to understand. If I put a mean of cero , and I chage the variance to 4.5.
+If I move the it wil touch cero, if the variance is one, the distance is cero, analize vector shennon coefficient.  shuolb be lower fo root(ln(2))., limOC(p,q)->0 dsj(pQ)
+
+overlap coeficients gos uner 1, and the otherone ln(2) but why??
+
+
+mesure in literature = total variation distance, definition identical, continuos or discrete, summ of diff absolute p-q, and if is continuos integral, 
+
+
+there is a relation between the area under the curves and the absolut difference
+
+if there is no inteserccion beween the areas is one minus one, 
+
+Exam, proof that this is the same, vurves, sums and integral total variation distance, 
+
+proof of doc and dtv, we have thos no t so complicated
+
+
+overlap distance is iqueal to the ottal variation distance,
+
+proof that doc(p,q) = dt (P,q) also similar, no so complicated
+
+
+Hellinger distance  dh(P,Q)
+
+is the L2 norm ( lookfor what is it, with a simple mathematical example), L2 norm of the difetence of the sware of q and sware of q.
+Look for the intuition idea, applicaitons and what do we exactly do with all of those metrics.
+
+If we want to compare apple with apple, we do it L2 norm/sqareroot(2) 
+
+all of those distacnes have post and const, but what do we do with all of them
+
+Different concepts later, True variation and correct model , and time by time we take data.
+
+Hellinger shows more significal values sooner
+
+Proof base assumption exercises.
+
+
+consulta como se ecaluan todas estas distancias en varias dimensiones pareciera que lso casos solo aplican 1D, pero me gustaria saber como es que se generalizan.
+
+
+
+he visto unas intercepcion con un ca curva caente ocmo exponencial y tienen diferentes puntos de interepcion pero no entiendo de que trata, como interpret y gano intuicion del tema.
+
+
+hsannon muestra mas higer value spaces, but I want to understand this, to the end of this curse,more exapmles of models drifts.
+Exercises this week.
+
+
+
