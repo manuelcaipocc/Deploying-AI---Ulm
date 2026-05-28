@@ -1,0 +1,89 @@
+not work with absolut numerbs, use probabilities in the calculation
+
+equiality of opotunity, parenty, metematical terms to express this matrix, to day we foucs in coexistent escenarios
+
+we need to understaand under with circunstances we should be able to have to matrixes
+
+Coexistence of equality of odds and parenty, regardless I am looking for positive or negative labels I am predictive positive, TP but also FP, TPR FPR should be identical,
+prediction got to be positive.
+
+this are the things that need to coexsist, its possible under wich circunstances, TPR, conditional probabilities.
+
+Bayes theorem: join probabilities distribution, an dthe corresponding ... look for bayes theorem.
+
+the join probability distribution across 2 random variables, divided by the probabiliy of woman.
+
+we can summarize, probability of dealing with positive predicion , label is cero.
+
+multiplication with bias.
+
+replacing FPR, positive rate, playing with bias, and condition probabilities. this means means equality of odds.
+
+try with 3 variables the proof of coexistance.
+
+the roc curve should be optimized in the coexistence DP. EODds, 
+
+before modeling, the analiying of the probability distribution of the data available,
+
+in reality, there is no possible to have demographic parenty cero, what we do is
+
+reducing it close to cero, what means to achive those metrics, 
+
+ways to improve, shifting probability distributions, acceptable metrics, and reducing Eods 0.3 is still okay, 
+goal is reduce infairness as much as possible,
+
+
+the DP and EOp requires a linear dependency de FPR A=0 abd FPR A=1, 
+
+depends of TPR, the linear corelation.
+
+we have to live with un balanced data set.!! :)
+we watn to be in a range of 0.4, for a proper model.
+
+in a ver good scenario voudl be poissble to have coexistence, but it has a cost in accuracy or any
+other metrics.
+
+look for what means R- TPR ,and how it does represent unbalanced data.
+
+before even starting, we need and understanding of the data.
+what is truly positive PPVPP, precision, noise
+
+Coexsistance between DP - PPVP
+
+review of bayes theorem, 
+we cal always divide by the P(A=0|Z*=1), for both sides of the equation, simplify values because in coexistance
+there are expression what are the same.
+
+there is again a linear term in this case R+= is the ratio for my positive positiv rate
+
+
+
+coexistence between DP - NPVP, same rules , another constant, and we use bayes theorem to disaggregate the equation
+
+in this case we apply R+ and R-, look for the acceptable area , green area.
+
+Accuracy,TP+TN/ALl, how accurate we are.
+
+coexistence with DP and ACCP: I guess this is for the test!
+
+Eop-ACCP.
+
+EoP= true positive rates, review again the definition, memorize
+
+methods to achieve fairness.
+
+F1-score= a mean PPV and PTR.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
